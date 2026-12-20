@@ -83,5 +83,40 @@ Dense top-20 + BM25 top-20 → RRF → cross-encoder (ms-marco-MiniLM-L-6-v2) sc
 
 One surprising note on hybrid rerenak execution results, q1 under hybrid scored 1/5 or 2/5 on identical retrieved chunks even at temperature 0 on consecutive runs (LLM behaves differently per execution)
 
+## QnA Output Samples from Mini RAG
+
+Mini-RAG over the Sherlock Holmes corpus.
+Type your question. Empty line or Ctrl-C to exit.
+
+? What did Wilson say about his pawnshop assistant?
+
+Wilson described his pawnshop assistant, Vincent Spaulding, as small, quick, and clever. He mentioned that Spaulding was willing to work for half wages because he wished to learn the trade. Additionally, Wilson noted that Spaulding had a fondness for photography and spent much time in the cellar developing pictures. (Source: The Red-Headed League — Holmes Investigates)
+
+  Sources:
+    - The Red-Headed League — Holmes Investigates
+    - The Red-Headed League — The Strange Work
+    - The Red-Headed League — Introduction
+  Latency: 4271ms
+
+? What did Holmes and Watson did in Stoke Moran?
+
+In Stoke Moran, Holmes and Watson examined the three bedrooms in the inhabited wing: Helen's old room, Julia's old room, and Doctor Roylott's room. In Julia's room (now Helen's), Holmes noted several oddities, including a bell-rope that connects to nothing, which is a dummy attached to a ventilator that opens into Doctor Roylott's bedroom rather than the outside air. He also observed that the bed is bolted to the floor and cannot be moved, and that the lamp burns near the bed with the dummy bell-pull hanging above the pillow. (Source: The Adventure of the Speckled Band — Holmes Investigates)
+
+  Sources:
+    - The Adventure of the Speckled Band — Holmes Investigates
+    - A Scandal in Bohemia — Holmes Disguises Himself
+    - The Adventure of the Engineer's Thumb — Holmes's Investigation
+  Latency: 4681ms
+
+? What happened in Summer of 1889 to Doctor Watson?
+
+In the summer of 1889, Doctor Watson was called early one morning to attend a patient at Paddington Station. A guard had brought in a young, pale, well-dressed gentleman whose right hand was wrapped in a bloody handkerchief, and his thumb was severed cleanly at the base. (Source: The Adventure of the Engineer's Thumb — Introduction)
+
+  Sources:
+    - A Scandal in Bohemia — Introduction
+    - The Adventure of the Engineer's Thumb — Introduction
+    - The Adventure of the Speckled Band — Holmes Investigates
+  Latency: 3759ms
+
 ## Note on tools
 Used Chat Assistant for python syntax help.
