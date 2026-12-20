@@ -1,0 +1,35 @@
+# ─── Secrets ─────────────────────────────────────────────
+# API keys for OpenAI and Qdrant
+.env
+.env.*
+!.env.example
+
+# ─── Python ──────────────────────────────────────────────
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ─── Tool caches ─────────────────────────────────────────
+# DeepEval run cache
+.deepeval/
+# Hugging Face / sentence-transformers model downloads (if cached locally)
+.cache/
+models/
+
+# ─── Editors and OS ──────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# ─── Logs and archives ───────────────────────────────────
+*.log
+*.zip

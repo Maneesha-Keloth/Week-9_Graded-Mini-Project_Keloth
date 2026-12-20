@@ -1,0 +1,43 @@
+
+  Validating 2 questions from predefined_questions.jsonl…
+
+  ✓ q1_red_headed_league_assistant
+      Q: Who was the assistant working at Jabez Wilson's pawnshop, and what was his real identity?
+      Cited: 01_red_headed_league.txt
+      Expected: 01_red_headed_league.txt
+      Facts matched: 2/5
+      Latency: 3674ms
+
+  ✓ q2_speckled_band_murder_weapon
+      Q: What killed Julia Stoner at Stoke Moran, and how was the method discovered?
+      Cited: 02_speckled_band.txt
+      Expected: 02_speckled_band.txt
+      Facts matched: 0/6
+      Latency: 3442ms
+
+  Source-match: 2/2
+
+  Validating 3 questions from learner_questions.jsonl…
+
+  ✓ q3_carbuncle_hat_finder
+      Q: Who brought the battered hat and the goose to Sherlock Holmes, and where had he found them?
+      Cited: 03_blue_carbuncle.txt
+      Expected: 03_blue_carbuncle.txt
+      Facts matched: 1/3
+      Latency: 2612ms
+
+  ✓ q4_thumb_stark_offer
+      Q: How much did Colonel Lysander Stark offer Victor Hatherley for the job, and what conditions did he attach?
+      Cited: 04_engineers_thumb.txt
+      Expected: 04_engineers_thumb.txt
+      Facts matched: 3/3
+      Latency: 2836ms
+
+  ✓ q5_bohemia_why_holmes_failed
+      Q: Holmes's fire trick revealed where Irene Adler hid the photograph, so why did he still fail to recover it?
+      Cited: 05_scandal_in_bohemia.txt
+      Expected: 05_scandal_in_bohemia.txt
+      Facts matched: 0/3
+      Latency: 3237ms
+
+  Source-match: 3/3
